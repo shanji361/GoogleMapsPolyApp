@@ -12,6 +12,15 @@ An Android Compose app showcasing a map with interactive trails and park areas.
 - **Bottom Sheets:** Show information for trail and park when tapped.  
 - **Floating Action Button (FAB):** Toggles the customization panel.  
 ---
+## How to Run
+1. Clone this repository:
+   ```
+   git clone https://github.com/shanji361/GoogleMapsPolyApp.git
+   ```
+2. Open the project in Android Studio.
+
+3. Run the app on an emulator or a physical Android device.
+--- 
 
 ## Reference 
 - CS501 Lecture 7 Examples 
