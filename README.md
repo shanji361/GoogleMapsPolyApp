@@ -15,4 +15,4 @@ An Android Compose app showcasing a map with interactive trails and park areas.
 
 ## Reference 
 - CS501 Lecture 7 Examples 
-- (Android Developers on Bottom sheets)[https://developer.android.com/develop/ui/compose/components/bottom-sheets]
+- [Android Developers on Bottom sheets](https://developer.android.com/develop/ui/compose/components/bottom-sheets)
