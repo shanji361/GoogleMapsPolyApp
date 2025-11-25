@@ -16,7 +16,7 @@
         android:theme="@style/Theme.GoogleMapTrailApp">
         <meta-data
             android:name="com.google.android.geo.API_KEY"
-            android:value="AIzaSyBZA0LOjiFAgD8M7dH9VgbKBvdu-3vLyo8"/>
+            android:value="api_key_here"/>
 
         <activity
             android:name=".MainActivity"
